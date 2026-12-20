@@ -167,7 +167,9 @@
           "tiktok.com",
           "tiktokcdn.com",
           "vidio.com",
-          "viu.com"
+          "viu.com",
+          "roblox.com",
+          "tiktok.com"
         ],
         "outbound": "PUBLIC RULE"
       }
