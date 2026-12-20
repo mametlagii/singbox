@@ -71,17 +71,6 @@
       "default": "Akun 1 (Jakarta)"
     },
     {
-      "type": "selector",
-      "tag": "PUBLIC RULE",
-      "outbounds": [
-        "Load Balance",
-        "Akun 1 (Jakarta)",
-        "Akun 2 (Toronto)",
-        "direct"
-      ],
-      "default": "Load Balance"
-    },
-    {
       "type": "urltest",
       "tag": "Load Balance",
       "outbounds": [
@@ -153,25 +142,19 @@
           "telegram",
           "signal"
         ],
-        "outbound": "PRIVATE RULE"
-      },
-      {
         "domain_suffix": [
-          "youtube.com",
-          "googlevideo.com",
-          "ytimg.com",
-          "netflix.com",
-          "nflxvideo.net",
-          "twitch.tv",
-          "spotify.com",
-          "tiktok.com",
-          "tiktokcdn.com",
-          "vidio.com",
-          "viu.com",
-          "roblox.com",
-          "tiktok.com"
+          "google.com",
+          "google.co.id",
+          "gmail.com",
+          "googlemail.com",
+          "googleapis.com",
+          "gstatic.com",
+          "googleusercontent.com",
+          "https://google.com",
+          "https://google.com",
+          "google-analytics.com"
         ],
-        "outbound": "PUBLIC RULE"
+        "outbound": "PRIVATE RULE"
       }
     ],
     "final": "PROXY",
