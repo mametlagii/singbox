@@ -67,7 +67,7 @@
         "Akun 4 (Toronto)"
       ],
       "url": "https://www.gstatic.com/generate_204",
-      "interval": "3m",
+      "interval": "1m",
       "tolerance": 50
     },
     {
@@ -137,7 +137,7 @@
     "clash_api": {
       "external_controller": "0.0.0.0:9090",
       "external_ui": "ui",
-      "secret": "PasswordDashboard123",
+      "secret": "",
       "default_mode": "Rule"
     },
     "cache_file": {
