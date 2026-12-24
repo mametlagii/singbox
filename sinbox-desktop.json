@@ -21,31 +21,6 @@
       {
         "clash_mode": "Direct",
         "server": "dns_direct"
-      },
-      {
-        "clash_mode": "Global",
-        "server": "dns_proxy"
-      },
-      {
-        "domain_suffix": [
-          "id",
-          "co.id",
-          "go.id",
-          "ac.id",
-          "sch.id",
-          "web.id",
-          "jago.com",
-          "dana.id",
-          "ovo.id",
-          "tokopedia.com",
-          "blibli.com",
-          "whatsapp.com",
-          "whatsapp.net",
-          "telegram.org",
-          "t.me",
-          "signal.org"
-        ],
-        "server": "dns_direct"
       }
     ],
     "final": "dns_proxy",
@@ -74,52 +49,42 @@
       "tag": "PROXY",
       "outbounds": [
         "Load Balance",
-        "Akun 1 (Jakarta)",
-        "Akun 2 (Singapore)",
+        "Akun 1 (Toronto)",
+        "Akun 2 (Toronto)",
         "Akun 3 (Toronto)",
+        "Akun 4 (Toronto)",
         "direct"
       ],
       "default": "Load Balance"
     },
     {
-      "type": "selector",
-      "tag": "PRIVATE RULE",
-      "outbounds": [
-        "Akun 1 (Jakarta)",
-        "Akun 2 (Singapore)",
-        "Akun 3 (Toronto)",
-        "Load Balance",
-        "direct"
-      ],
-      "default": "Akun 1 (Jakarta)"
-    },
-    {
       "type": "urltest",
       "tag": "Load Balance",
       "outbounds": [
-        "Akun 1 (Jakarta)",
-        "Akun 2 (Singapore)",
-        "Akun 3 (Toronto)"
+        "Akun 1 (Toronto)",
+        "Akun 2 (Toronto)",
+        "Akun 3 (Toronto)",
+        "Akun 4 (Toronto)"
       ],
-      "url": "https://gstatic.com",
+      "url": "https://www.gstatic.com/generate_204",
       "interval": "3m",
       "tolerance": 50
     },
     {
       "type": "shadowsocks",
-      "tag": "Akun 1 (Jakarta)",
-      "server": "87.229.48.9",
+      "tag": "Akun 1 (Toronto)",
+      "server": "178.93.212.153",
       "server_port": 19999,
       "method": "aes-256-gcm",
-      "password": "GANTI_DENGAN_PASSWORD_BARU_KAMU"
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "type": "shadowsocks",
-      "tag": "Akun 2 (Singapore)",
-      "server": "149.88.107.42",
+      "tag": "Akun 2 (Toronto)",
+      "server": "178.93.212.9",
       "server_port": 19999,
       "method": "aes-256-gcm",
-      "password": "GANTI_DENGAN_PASSWORD_BARU_KAMU"
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "type": "shadowsocks",
@@ -127,7 +92,15 @@
       "server": "158.173.16.9",
       "server_port": 19999,
       "method": "aes-256-gcm",
-      "password": "GANTI_DENGAN_PASSWORD_BARU_KAMU"
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "Akun 4 (Toronto)",
+      "server": "178.93.212.9",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "type": "direct",
@@ -154,35 +127,6 @@
       {
         "clash_mode": "Global",
         "outbound": "PROXY"
-      },
-      {
-        "domain_suffix": [
-          "id",
-          "co.id",
-          "go.id",
-          "ac.id",
-          "sch.id",
-          "web.id",
-          "jago.com",
-          "dana.id",
-          "ovo.id",
-          "tokopedia.com",
-          "blibli.com",
-          "whatsapp.com",
-          "whatsapp.net",
-          "telegram.org",
-          "t.me",
-          "signal.org",
-          "google.com",
-          "google.co.id",
-          "gmail.com",
-          "googlemail.com",
-          "googleapis.com",
-          "gstatic.com",
-          "googleusercontent.com",
-          "google-analytics.com"
-        ],
-        "outbound": "PRIVATE RULE"
       }
     ],
     "final": "PROXY",
@@ -193,7 +137,7 @@
     "clash_api": {
       "external_controller": "0.0.0.0:9090",
       "external_ui": "ui",
-      "secret": "",
+      "secret": "PasswordDashboard123",
       "default_mode": "Rule"
     },
     "cache_file": {
