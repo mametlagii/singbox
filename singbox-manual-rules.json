@@ -46,9 +46,9 @@
   "outbounds": [
     {
       "type": "selector",
-      "tag": "proxy",
+      "tag": "Load Balance",
       "outbounds": [
-        "auto-lb",
+        "Load Balance",
         "Jakarta Pusat, JK, Indonesia",
         "Toronto 1 (178.93.212.153)",
         "Toronto 2 (178.93.212.9)",
@@ -56,7 +56,7 @@
         "Toronto 4 (38.111.114.86)",
         "direct"
       ],
-      "default": "auto-lb",
+      "default": "Load Balance",
       "interrupt_exist_connections": false
     },
     {
@@ -76,7 +76,7 @@
     },
     {
       "type": "urltest",
-      "tag": "auto-lb",
+      "tag": "Load Balance",
       "outbounds": [
         "Jakarta Pusat, JK, Indonesia",
         "Toronto 1 (178.93.212.153)",
