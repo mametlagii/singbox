@@ -46,7 +46,7 @@
   "outbounds": [
     {
       "type": "selector",
-      "tag": "proxy",
+      "tag": "TUN",
       "outbounds": [
         "Load Balancing",
         "Jakarta Pusat, JK, Indonesia",
@@ -154,7 +154,7 @@
       },
       {
         "clash_mode": "global",
-        "outbound": "proxy"
+        "outbound": "TUN"
       },
       {
         "domain_suffix": [
