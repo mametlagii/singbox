@@ -54,7 +54,6 @@
         "Toronto 2 (178.93.212.9)",
         "Toronto 3 (158.173.16.9)",
         "Toronto 4 (38.111.114.86)",
-        
         "direct"
       ],
       "default": "Load Balancing",
@@ -68,8 +67,7 @@
         "Toronto 1 (178.93.212.153)",
         "Toronto 2 (178.93.212.9)",
         "Toronto 3 (158.173.16.9)",
-        "Toronto 4 (38.111.114.86)"
-        
+        "Toronto 4 (38.111.114.86)"        
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "3m",
@@ -87,8 +85,7 @@
         "Toronto 1 (178.93.212.153)",
         "Toronto 2 (178.93.212.9)",
         "Toronto 3 (158.173.16.9)",
-        "Toronto 4 (38.111.114.86)"
-        
+        "Toronto 4 (38.111.114.86)"        
       ],
       "default": "direct",
       "interrupt_exist_connections": false
