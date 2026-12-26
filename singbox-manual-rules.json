@@ -9,7 +9,7 @@
         "tag": "dns-remote",
         "type": "https",
         "server": "1.1.1.1",
-        "detour": "proxy"
+        "detour": "TUN"
       },
       {
         "tag": "dns-direct",
