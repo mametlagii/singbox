@@ -49,7 +49,6 @@
       "tag": "TUN",
       "outbounds": [
         "Load Balancing",
-        #"Jakarta Pusat, JK, Indonesia",#
         "Toronto 1 (178.93.212.153)",
         "Toronto 2 (178.93.212.9)",
         "Toronto 3 (158.173.16.9)",
@@ -63,7 +62,6 @@
       "type": "urltest",
       "tag": "Load Balancing",
       "outbounds": [
-        #"Jakarta Pusat, JK, Indonesia",#
         "Toronto 1 (178.93.212.153)",
         "Toronto 2 (178.93.212.9)",
         "Toronto 3 (158.173.16.9)",
