@@ -53,6 +53,9 @@
         "Akun 2 (Toronto)",
         "Akun 3 (Toronto)",
         "Akun 4 (Toronto)",
+        "Akun 5 (Toronto)",
+        "Akun 6 (Toronto)",
+        "Akun 7 (Toronto)",
         "direct"
       ],
       "default": "Load Balance"
@@ -64,7 +67,10 @@
         "Akun 1 (Toronto)",
         "Akun 2 (Toronto)",
         "Akun 3 (Toronto)",
-        "Akun 4 (Toronto)"
+        "Akun 4 (Toronto)",
+        "Akun 5 (Toronto)",
+        "Akun 6 (Toronto)",
+        "Akun 7 (Toronto)"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "1m",
@@ -98,6 +104,30 @@
       "type": "shadowsocks",
       "tag": "Akun 4 (Toronto)",
       "server": "178.93.212.9",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "Akun 5 (Toronto)",
+      "server": "38.111.114.86",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "Akun 6 (Toronto)",
+      "server": "158.173.16.9",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "Akun 7 (Toronto)",
+      "server": "178.93.212.153",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
