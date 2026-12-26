@@ -61,37 +61,7 @@
     },
     {
       "type": "selector",
-      "tag": "google-family",
-      "outbounds": [
-        "direct",
-        "Jakarta Pusat, JK, Indonesia",
-        "Toronto 1 (178.93.212.153)",
-        "Toronto 2 (178.93.212.9)",
-        "Toronto 3 (158.173.16.9)",
-        "Toronto 4 (38.111.114.86)",
-        "auto-lb"
-      ],
-      "default": "direct",
-      "interrupt_exist_connections": false
-    },
-    {
-      "type": "selector",
-      "tag": "banking",
-      "outbounds": [
-        "direct",
-        "Jakarta Pusat, JK, Indonesia",
-        "Toronto 1 (178.93.212.153)",
-        "Toronto 2 (178.93.212.9)",
-        "Toronto 3 (158.173.16.9)",
-        "Toronto 4 (38.111.114.86)",
-        "auto-lb"
-      ],
-      "default": "direct",
-      "interrupt_exist_connections": false
-    },
-    {
-      "type": "selector",
-      "tag": "shopping",
+      "tag": "Private",
       "outbounds": [
         "direct",
         "Jakarta Pusat, JK, Indonesia",
@@ -194,15 +164,23 @@
           "one.google.com",
           "payments.google.com",
           "googlepay.com",
-          "gstatic.com"
+          "gstatic.com",
+          "klikbca.com",
+          "bca.co.id",
+          "bankmandiri.co.id",
+          "bri.co.id",
+          "bni.co.id",
+          "bankjago.com",
+          "seabank.co.id",
+          "tokopedia.com",
+          "shopee.co.id",
+          "blibli.com",
+          "lazada.co.id",
+          "bukalapak.com",
+          "amazon.com"
         ],
         "domain_keyword": [
-          "familylink"
-        ],
-        "outbound": "google-family"
-      },
-      {
-        "domain_keyword": [
+          "familylink",
           "bca",
           "bni",
           "bri",
@@ -218,21 +196,7 @@
           "bsi",
           "bank",
           "banking",
-          "qris"
-        ],
-        "domain_suffix": [
-          "klikbca.com",
-          "bca.co.id",
-          "bankmandiri.co.id",
-          "bri.co.id",
-          "bni.co.id",
-          "bankjago.com",
-          "seabank.co.id"
-        ],
-        "outbound": "banking"
-      },
-      {
-        "domain_keyword": [
+          "qris",
           "tokopedia",
           "shopee",
           "bukalapak",
@@ -242,15 +206,7 @@
           "amazon",
           "ebay"
         ],
-        "domain_suffix": [
-          "tokopedia.com",
-          "shopee.co.id",
-          "blibli.com",
-          "lazada.co.id",
-          "bukalapak.com",
-          "amazon.com"
-        ],
-        "outbound": "shopping"
+        "outbound": "Private"
       }
     ],
     "final": "proxy",
