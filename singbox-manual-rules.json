@@ -244,7 +244,7 @@
         "outbound": "Private"
       }
     ],
-    "final": "proxy",
+    "final": "TUN",
     "auto_detect_interface": true,
     "default_domain_resolver": "dns-direct"
   },
