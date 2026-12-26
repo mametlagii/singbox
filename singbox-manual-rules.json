@@ -46,9 +46,9 @@
   "outbounds": [
     {
       "type": "selector",
-      "tag": "Load Balance",
+      "tag": "proxy",
       "outbounds": [
-        "Load Balance",
+        "auto-lb",
         "Jakarta Pusat, JK, Indonesia",
         "Toronto 1 (178.93.212.153)",
         "Toronto 2 (178.93.212.9)",
@@ -56,27 +56,12 @@
         "Toronto 4 (38.111.114.86)",
         "direct"
       ],
-      "default": "Load Balance",
-      "interrupt_exist_connections": false
-    },
-    {
-      "type": "selector",
-      "tag": "Private",
-      "outbounds": [
-        "direct",
-        "Jakarta Pusat, JK, Indonesia",
-        "Toronto 1 (178.93.212.153)",
-        "Toronto 2 (178.93.212.9)",
-        "Toronto 3 (158.173.16.9)",
-        "Toronto 4 (38.111.114.86)",
-        "auto-lb"
-      ],
-      "default": "direct",
+      "default": "auto-lb",
       "interrupt_exist_connections": false
     },
     {
       "type": "urltest",
-      "tag": "Load Balance",
+      "tag": "auto-lb",
       "outbounds": [
         "Jakarta Pusat, JK, Indonesia",
         "Toronto 1 (178.93.212.153)",
@@ -88,6 +73,21 @@
       "interval": "3m",
       "tolerance": 50,
       "idle_timeout": "30m",
+      "interrupt_exist_connections": false
+    },
+    {
+      "type": "selector",
+      "tag": "Private",
+      "outbounds": [
+        "direct",
+        "auto-lb",
+        "Jakarta Pusat, JK, Indonesia",
+        "Toronto 1 (178.93.212.153)",
+        "Toronto 2 (178.93.212.9)",
+        "Toronto 3 (158.173.16.9)",
+        "Toronto 4 (38.111.114.86)"
+      ],
+      "default": "direct",
       "interrupt_exist_connections": false
     },
     {
