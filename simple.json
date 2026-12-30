@@ -43,8 +43,7 @@
       "tag": "proxy",
       "outbounds": [
         "auto-lb",
-        "Jakarta Pusat, JK, Indonesia",
-        "Toronto, ON, Canada"
+        "Jakarta Pusat, JK, Indonesia"
       ],
       "default": "auto-lb",
       "interrupt_exist_connections": false
@@ -53,8 +52,7 @@
       "type": "urltest",
       "tag": "auto-lb",
       "outbounds": [
-        "Jakarta Pusat, JK, Indonesia",
-        "Toronto, ON, Canada"
+        "Jakarta Pusat, JK, Indonesia"
       ],
       "url": "https://gstatic.com",
       "interval": "3m",
@@ -66,14 +64,6 @@
       "type": "shadowsocks",
       "tag": "Jakarta Pusat, JK, Indonesia",
       "server": "87.229.48.9",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "Toronto, ON, Canada",
-      "server": "158.173.16.9",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
