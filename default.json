@@ -50,7 +50,7 @@
       "outbounds": [
         "Load Balancing",
         "Toronto 1 (178.93.212.153)",
-        "Toronto 3 (158.173.16.9)"
+        "Toronto 3 (158.173.16.9)",
         "direct"
       ],
       "default": "Load Balancing",
