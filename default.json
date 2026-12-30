@@ -50,8 +50,7 @@
       "outbounds": [
         "Load Balancing",
         "Toronto 1 (178.93.212.153)",
-        "Toronto 3 (158.173.16.9)",
-        "Toronto 4 (38.111.114.86)",
+        "Toronto 3 (158.173.16.9)"
         "direct"
       ],
       "default": "Load Balancing",
@@ -62,8 +61,7 @@
       "tag": "Load Balancing",
       "outbounds": [
         "Toronto 1 (178.93.212.153)",
-        "Toronto 3 (158.173.16.9)",
-        "Toronto 4 (38.111.114.86)"
+        "Toronto 3 (158.173.16.9)"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "5s",
@@ -83,14 +81,6 @@
       "type": "shadowsocks",
       "tag": "Toronto 3 (158.173.16.9)",
       "server": "158.173.16.9",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "Toronto 4 (38.111.114.86)",
-      "server": "38.111.114.86",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
