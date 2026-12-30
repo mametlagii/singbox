@@ -66,9 +66,9 @@
         "Toronto 4 (38.111.114.86)"
       ],
       "url": "https://www.gstatic.com/generate_204",
-      "interval": "3m",
+      "interval": "5s",
       "tolerance": 50,
-      "idle_timeout": "30m",
+      "idle_timeout": "30s",
       "interrupt_exist_connections": false
     },
     {
