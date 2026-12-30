@@ -55,9 +55,9 @@
         "Jakarta Pusat, JK, Indonesia"
       ],
       "url": "https://gstatic.com",
-      "interval": "3m",
+      "interval": "5s",
       "tolerance": 50,
-      "idle_timeout": "30m",
+      "idle_timeout": "30s",
       "interrupt_exist_connections": false
     },
     {
