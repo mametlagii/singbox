@@ -45,7 +45,6 @@
         "auto-lb",
         "Jakarta Pusat, JK, Indonesia",
         "Singapore, Singapore",
-        "Kuala Lumpur, 14, Malaysia (151.244.14.18)",
         "Kuala Lumpur, 14, Malaysia (152.233.3.33)"
       ],
       "default": "auto-lb",
@@ -57,7 +56,6 @@
       "outbounds": [
         "Jakarta Pusat, JK, Indonesia",
         "Singapore, Singapore",
-        "Kuala Lumpur, 14, Malaysia (151.244.14.18)",
         "Kuala Lumpur, 14, Malaysia (152.233.3.33)"
       ],
       "url": "https://gstatic.com",
@@ -78,14 +76,6 @@
       "type": "shadowsocks",
       "tag": "Singapore, Singapore",
       "server": "91.124.168.18",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "Kuala Lumpur, 14, Malaysia (151.244.14.18)",
-      "server": "151.244.14.18",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
