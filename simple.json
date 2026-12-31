@@ -76,7 +76,7 @@
       "server": "87.229.48.9",
       "server_port": 19999,
       "method": "aes-256-gcm",
-      "password": "gzOZzXMjkV+FhIAEYKP7CbD58LlqvlgH/wSTIMpbHMM="
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "type": "shadowsocks",
@@ -84,7 +84,7 @@
       "server": "91.124.168.18",
       "server_port": 19999,
       "method": "aes-256-gcm",
-      "password": "k94l4kWJ6ikbCEp/Iphr3Z7iJt3EN8dTulPGFoXidnU="
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "type": "direct",
@@ -125,12 +125,12 @@
   "experimental": {
     "cache_file": {
       "enabled": true,
-      "store_dns": false
+      "store_dns": true
     },
     "clash_api": {
-      "external_controller": "127.0.0.1:9090",
+      "external_controller": "0.0.0.0:9090",
       "external_ui": "ui",
-      "secret": "lfBtdVcZK7MPQvTTKcX4g8dzhI35Gi2K",
+      "secret": "",
       "default_mode": "Rule"
     }
   }
