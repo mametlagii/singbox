@@ -51,7 +51,6 @@
       "outbounds": [
         "Load Balancing",
         "Jakarta Pusat, JK, Indonesia",
-        "Singapore, Singapore",
         "direct"
       ],
       "default": "Load Balancing",
@@ -61,8 +60,7 @@
       "type": "urltest",
       "tag": "Load Balancing",
       "outbounds": [
-        "Jakarta Pusat, JK, Indonesia",
-        "Singapore, Singapore"
+        "Jakarta Pusat, JK, Indonesia"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "1m",
@@ -74,14 +72,6 @@
       "type": "shadowsocks",
       "tag": "Jakarta Pusat, JK, Indonesia",
       "server": "87.229.48.9",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "Singapore, Singapore",
-      "server": "91.124.168.18",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
