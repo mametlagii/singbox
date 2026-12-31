@@ -34,7 +34,6 @@
         "172.19.0.1/30"
       ],
       "mtu": 1400,
-      "stack": "mixed",
       "auto_route": true,
       "strict_route": true
     },
@@ -63,7 +62,7 @@
       "tag": "Load Balancing",
       "outbounds": [
         "Toronto 1 (178.93.212.153)",
-        "Toronto 2 (158.173.16.9)",
+        "Toronto 2 (158.173.16.9)"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "5s",
