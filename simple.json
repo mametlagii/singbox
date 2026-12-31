@@ -9,12 +9,18 @@
         "tag": "dns-remote",
         "type": "https",
         "server": "1.1.1.1",
-        "detour": "proxy"
+        "detour": "TUN"
       },
       {
         "tag": "dns-direct",
-        "type": "https",
+        "type": "udp",
         "server": "1.0.0.1"
+      }
+    ],
+    "rules": [
+      {
+        "clash_mode": "direct",
+        "server": "dns-direct"
       }
     ],
     "final": "dns-remote",
@@ -27,6 +33,8 @@
       "address": [
         "172.19.0.1/30"
       ],
+      "mtu": 1400,
+      "stack": "mixed",
       "auto_route": true,
       "strict_route": true
     },
@@ -40,28 +48,29 @@
   "outbounds": [
     {
       "type": "selector",
-      "tag": "proxy",
+      "tag": "TUN",
       "outbounds": [
-        "auto-lb",
+        "Load Balancing",
         "Jakarta Pusat, JK, Indonesia",
         "Singapore, Singapore",
-        "Kuala Lumpur, 14, Malaysia (152.233.3.33)"
+        "Kuala Lumpur, 14, Malaysia (152.233.3.33)",
+        "direct"
       ],
-      "default": "auto-lb",
+      "default": "Load Balancing",
       "interrupt_exist_connections": false
     },
     {
       "type": "urltest",
-      "tag": "auto-lb",
+      "tag": "Load Balancing",
       "outbounds": [
         "Jakarta Pusat, JK, Indonesia",
         "Singapore, Singapore",
         "Kuala Lumpur, 14, Malaysia (152.233.3.33)"
       ],
-      "url": "https://gstatic.com",
-      "interval": "5s",
-      "tolerance": 50,
-      "idle_timeout": "30s",
+      "url": "https://www.gstatic.com/generate_204",
+      "interval": "1m",
+      "tolerance": 150,
+      "idle_timeout": "10m",
       "interrupt_exist_connections": false
     },
     {
@@ -103,19 +112,24 @@
         "action": "hijack-dns"
       },
       {
+        "network": "udp",
+        "port": 443,
+        "action": "reject"
+      },
+      {
+        "ip_is_private": true,
+        "outbound": "direct"
+      },
+      {
         "clash_mode": "direct",
         "outbound": "direct"
       },
       {
         "clash_mode": "global",
-        "outbound": "proxy"
-      },
-      {
-        "ip_is_private": true,
-        "outbound": "direct"
+        "outbound": "TUN"
       }
     ],
-    "final": "proxy",
+    "final": "TUN",
     "auto_detect_interface": true,
     "default_domain_resolver": "dns-direct"
   },
@@ -125,7 +139,10 @@
       "store_dns": true
     },
     "clash_api": {
-      "external_controller": "127.0.0.1:9090"
+      "external_controller": "127.0.0.1:9090",
+      "external_ui": "ui",
+      "secret": "",
+      "default_mode": "Rule"
     }
   }
 }
