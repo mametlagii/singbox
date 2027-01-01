@@ -55,7 +55,6 @@
         "Toronto 4 (178.93.212.198)",
         "Toronto 5 (178.93.212.9)",
         "Toronto 6 (178.93.212.63)",
-        "Los Angeles, CA, United States",
         "direct"
       ],
       "default": "Load Balancing",
@@ -69,8 +68,7 @@
         "Toronto 2 (158.173.16.9)",
         "Toronto 4 (178.93.212.198)",
         "Toronto 5 (178.93.212.9)",
-        "Toronto 6 (178.93.212.63)",
-        "Los Angeles, CA, United States"
+        "Toronto 6 (178.93.212.63)"
       ],
       "url": "https://gstatic.com",
       "interval": "5s",
@@ -121,15 +119,6 @@
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-      "tcp_fast_open": true
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "Los Angeles, CA, United States",
-      "server": "https://portablesubmarines.com",
-      "server_port": 18760,
-      "method": "aes-256-gcm",
-      "password": "5aUzhw8fGV8xRvVz",
       "tcp_fast_open": true
     },
     {
