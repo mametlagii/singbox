@@ -50,8 +50,8 @@
       "tag": "TUN",
       "outbounds": [
         "Load Balancing",
-        "Toronto 1 (178.93.212.153)",
-        "Toronto, ON, Canada (38.111.114.86)",
+        "JOIN (178.93.212.153)",
+        "PLAY (38.111.114.86)",
         "direct"
       ],
       "default": "Load Balancing",
