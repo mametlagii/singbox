@@ -51,9 +51,7 @@
       "outbounds": [
         "Load Balancing",
         "Toronto 1 (178.93.212.153)",
-        "Toronto 4 (178.93.212.198)",
         "Toronto, ON, Canada (38.111.114.86)",
-        "Toronto, ON, Canada (158.173.16.9)",
         "direct"
       ],
       "default": "Load Balancing",
@@ -63,10 +61,8 @@
       "type": "urltest",
       "tag": "Load Balancing",
       "outbounds": [
-        "Toronto 1 (178.93.212.153)",
-        "Toronto 4 (178.93.212.198)",
-        "Toronto, ON, Canada (38.111.114.86)",
-        "Toronto, ON, Canada (158.173.16.9)"
+        "JOIN (178.93.212.153)",
+        "PLAY (38.111.114.86)"
       ],
       "url": "https://gstatic.com",
       "interval": "15s",
@@ -76,7 +72,7 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "Toronto 1 (178.93.212.153)",
+      "tag": "JOIN (178.93.212.153)",
       "server": "178.93.212.153",
       "server_port": 19999,
       "method": "aes-256-gcm",
@@ -85,26 +81,8 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "Toronto 4 (178.93.212.198)",
-      "server": "178.93.212.198",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-      "tcp_fast_open": true
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "Toronto, ON, Canada (38.111.114.86)",
+      "tag": "PLAY (38.111.114.86)",
       "server": "38.111.114.86",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-      "tcp_fast_open": true
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "Toronto, ON, Canada (158.173.16.9)",
-      "server": "158.173.16.9",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
